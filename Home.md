@@ -8,3 +8,6 @@ Notes
   * Coding with Prime Factor Kata
   * Introduction to SOLOD
 * Day 2
+  * Kata Harry potter (Homework)
+  * SOLID workshop
+  * Testing with Spring Boot 2.0
